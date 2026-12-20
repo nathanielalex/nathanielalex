@@ -1,10 +1,11 @@
 <h1 align="center">Hi 👋, I'm Nathaniel Alexander</h1>
 
 # 💫 About Me:
-🎓 CS student @ Binus University  
-👨‍🏫 Software laboratory assistant @ Binus University  
-💻 Aspiring full stack developer  
-🤖 AI enthusiast  
+- Full stack developer
+- Backend engineer intern @ BCA
+- CS student @ Binus University  
+- Ex-software laboratory assistant @ Binus University    
+- AI enthusiast  
 
 🌐 **Portfolio:** [nathanielalexander.vercel.app](https://nathanielalexander.vercel.app/)  
 🔗 **LinkedIn:** [linkedin.com/in/nathanielalex](https://www.linkedin.com/in/nathanielalex/)
